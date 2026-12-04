@@ -1,6 +1,6 @@
 # Mark Complete Gate for H5P (Moodle)
 
-Learners can click **Mark as done** on a Moodle activity without even trying the H5P on its page. This plugin keeps
+Learners can click **Mark as done** on a Moodle™ activity without even trying the H5P on its page. This plugin keeps
 the button locked until every H5P on the page is completed, and passed when it's scored.
 
 ![A Moodle page with H5P: the Mark as done button is locked, with the message "Please complete the H5P activity on this page to enable the Mark as done button."](docs/screenshot-locked.png)
@@ -65,3 +65,7 @@ GNU GPL v3 or later (see `LICENSE`).
 
 H5P is a registered trademark of H5P Group. This plugin is independent: it is not made or endorsed by H5P Group.
 Made by Patrick Kellogg.
+
+## Trademarks
+
+Moodle™ is a registered trademark of Moodle Pty Ltd. This plugin is not affiliated with or endorsed by Moodle Pty Ltd.

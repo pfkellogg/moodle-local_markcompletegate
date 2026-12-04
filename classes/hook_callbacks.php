@@ -33,9 +33,7 @@ class hook_callbacks {
         if ($config === null) {
             return;
         }
-        $PAGE->requires->js_init_code('window.localMarkcompletegate = ' . json_encode($config) . ';');
-        $PAGE->requires->js(new \moodle_url('/local/markcompletegate/js/gate.js',
-            ['v' => get_config('local_markcompletegate', 'version')]));
+        $PAGE->requires->js_call_amd('local_markcompletegate/gate', 'init', [$config]);
     }
 
     /**
