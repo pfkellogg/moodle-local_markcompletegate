@@ -40,7 +40,7 @@ gated.
    `local/markcompletegate`; `public/local/markcompletegate` in Moodle 5.1+).
 2. Visit **Site administration → Notifications** to finish.
 
-Uses Moodle's built-in H5P. Requires Moodle 4.1 or later. Tested on Moodle 4.5.16 (LTS) with PHP 8.2 and MySQL 8.4.
+Uses Moodle's built-in H5P. Requires Moodle 4.1 or later. Tested on Moodle 4.5.17 (LTS) with PHP 8.2 and MySQL 8.4.
 It has no database tables of its own.
 
 ## Good to know
